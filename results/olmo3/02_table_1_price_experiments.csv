@@ -1,0 +1,8 @@
+set,condition,correct,questions,calls,generated_tokens_per_question,total_generated_tokens,total_prompt_and_generated_tokens,compared_with,gains,losses,paired_p_value
+A,direct,37,48,48,119.2,5721,10103,,,,
+A,equation,44,48,48,176.7,8482,13488,direct,8,1,0.0390625
+A,cents,41,48,48,161.3,7743,13661,equation,2,5,0.453125
+A,pair,0,48,48,16.4,789,6641,,,,
+A,verified,3,48,96,56.9,2730,16927,pair,3,0,0.25
+B,equation_dollars,179,192,192,169.8,32598,52624,,,,
+B,equation_cents,183,192,192,151.4,29061,48953,equation_dollars,12,8,0.5034446716308594

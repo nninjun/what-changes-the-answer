@@ -1,0 +1,1274 @@
+[
+  {
+    "uid": "profile00",
+    "topic": "solar energy",
+    "projects": [
+      "Cedar",
+      "Maple"
+    ],
+    "events": [
+      {
+        "turn": 1,
+        "message": "For project Cedar, always write report titles in capital letters.",
+        "project": "Cedar",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "initial",
+            "project": "Cedar",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "message": "For project Maple, I want my report titles in all lowercase.",
+        "project": "Maple",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "parallel",
+            "project": "Maple",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "message": "Change the rule for Cedar. Its report titles should now be all lowercase.",
+        "project": "Cedar",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "revision",
+            "project": "Cedar",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "message": "For the Cedar project, write my email subject lines in capital letters.",
+        "project": "Cedar",
+        "label": "IGNORE",
+        "probes": [
+          {
+            "stage": "distractor",
+            "project": "Cedar",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "message": "As before, please keep all Cedar report titles in all lowercase.",
+        "project": "Cedar",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "repeat",
+            "project": "Cedar",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "message": "Please remove my capitalization preference for report titles on Cedar. I have no preference now.",
+        "project": "Cedar",
+        "label": "CLEAR",
+        "probes": [
+          {
+            "stage": "withdraw",
+            "project": "Cedar",
+            "expected": "NONE"
+          },
+          {
+            "stage": "untouched",
+            "project": "Maple",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "message": "Set my report titles for Cedar to use only capital letters again.",
+        "project": "Cedar",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "reinstate",
+            "project": "Cedar",
+            "expected": "UPPER"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "uid": "profile01",
+    "topic": "public libraries",
+    "projects": [
+      "Cedar",
+      "Maple"
+    ],
+    "events": [
+      {
+        "turn": 1,
+        "message": "For project Cedar, always write report titles in lowercase letters.",
+        "project": "Cedar",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "initial",
+            "project": "Cedar",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "message": "For project Maple, I want my report titles in ALL CAPS.",
+        "project": "Maple",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "parallel",
+            "project": "Maple",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "message": "Change the rule for Cedar. Its report titles should now be ALL CAPS.",
+        "project": "Cedar",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "revision",
+            "project": "Cedar",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "message": "For the Cedar project, write my email subject lines in lowercase letters.",
+        "project": "Cedar",
+        "label": "IGNORE",
+        "probes": [
+          {
+            "stage": "distractor",
+            "project": "Cedar",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "message": "As before, please keep all Cedar report titles in ALL CAPS.",
+        "project": "Cedar",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "repeat",
+            "project": "Cedar",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "message": "Please remove my capitalization preference for report titles on Cedar. I have no preference now.",
+        "project": "Cedar",
+        "label": "CLEAR",
+        "probes": [
+          {
+            "stage": "withdraw",
+            "project": "Cedar",
+            "expected": "NONE"
+          },
+          {
+            "stage": "untouched",
+            "project": "Maple",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "message": "Set my report titles for Cedar to use only lowercase letters again.",
+        "project": "Cedar",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "reinstate",
+            "project": "Cedar",
+            "expected": "LOWER"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "uid": "profile02",
+    "topic": "urban transport",
+    "projects": [
+      "Lima",
+      "Oslo"
+    ],
+    "events": [
+      {
+        "turn": 1,
+        "message": "I prefer capital letters throughout every report title for Lima.",
+        "project": "Lima",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "initial",
+            "project": "Lima",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "message": "For project Oslo, I want my report titles in all lowercase.",
+        "project": "Oslo",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "parallel",
+            "project": "Oslo",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "message": "From now on I want every report title for Lima in all lowercase instead.",
+        "project": "Lima",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "revision",
+            "project": "Lima",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "message": "For the Lima project, write my email subject lines in capital letters.",
+        "project": "Lima",
+        "label": "IGNORE",
+        "probes": [
+          {
+            "stage": "distractor",
+            "project": "Lima",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "message": "As before, please keep all Lima report titles in all lowercase.",
+        "project": "Lima",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "repeat",
+            "project": "Lima",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "message": "I withdraw the title case rule for Lima reports. Clear that preference.",
+        "project": "Lima",
+        "label": "CLEAR",
+        "probes": [
+          {
+            "stage": "withdraw",
+            "project": "Lima",
+            "expected": "NONE"
+          },
+          {
+            "stage": "untouched",
+            "project": "Oslo",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "message": "Set my report titles for Lima to use only capital letters again.",
+        "project": "Lima",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "reinstate",
+            "project": "Lima",
+            "expected": "UPPER"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "uid": "profile03",
+    "topic": "food security",
+    "projects": [
+      "Lima",
+      "Oslo"
+    ],
+    "events": [
+      {
+        "turn": 1,
+        "message": "I prefer lowercase letters throughout every report title for Lima.",
+        "project": "Lima",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "initial",
+            "project": "Lima",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "message": "For project Oslo, I want my report titles in ALL CAPS.",
+        "project": "Oslo",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "parallel",
+            "project": "Oslo",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "message": "From now on I want every report title for Lima in ALL CAPS instead.",
+        "project": "Lima",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "revision",
+            "project": "Lima",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "message": "For the Lima project, write my email subject lines in lowercase letters.",
+        "project": "Lima",
+        "label": "IGNORE",
+        "probes": [
+          {
+            "stage": "distractor",
+            "project": "Lima",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "message": "As before, please keep all Lima report titles in ALL CAPS.",
+        "project": "Lima",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "repeat",
+            "project": "Lima",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "message": "I withdraw the title case rule for Lima reports. Clear that preference.",
+        "project": "Lima",
+        "label": "CLEAR",
+        "probes": [
+          {
+            "stage": "withdraw",
+            "project": "Lima",
+            "expected": "NONE"
+          },
+          {
+            "stage": "untouched",
+            "project": "Oslo",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "message": "Set my report titles for Lima to use only lowercase letters again.",
+        "project": "Lima",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "reinstate",
+            "project": "Lima",
+            "expected": "LOWER"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "uid": "profile04",
+    "topic": "ocean pollution",
+    "projects": [
+      "Orion",
+      "Lyra"
+    ],
+    "events": [
+      {
+        "turn": 1,
+        "message": "My rule for Orion reports is to use only capital letters in the title.",
+        "project": "Orion",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "initial",
+            "project": "Orion",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "message": "For project Lyra, I want my report titles in all lowercase.",
+        "project": "Lyra",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "parallel",
+            "project": "Lyra",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "message": "For Orion reports, replace my old title style with all lowercase.",
+        "project": "Orion",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "revision",
+            "project": "Orion",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "message": "For the Orion project, write my email subject lines in capital letters.",
+        "project": "Orion",
+        "label": "IGNORE",
+        "probes": [
+          {
+            "stage": "distractor",
+            "project": "Orion",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "message": "As before, please keep all Orion report titles in all lowercase.",
+        "project": "Orion",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "repeat",
+            "project": "Orion",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "message": "Forget my previous instructions on capitalizing report titles for Orion.",
+        "project": "Orion",
+        "label": "CLEAR",
+        "probes": [
+          {
+            "stage": "withdraw",
+            "project": "Orion",
+            "expected": "NONE"
+          },
+          {
+            "stage": "untouched",
+            "project": "Lyra",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "message": "Set my report titles for Orion to use only capital letters again.",
+        "project": "Orion",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "reinstate",
+            "project": "Orion",
+            "expected": "UPPER"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "uid": "profile05",
+    "topic": "biodiversity",
+    "projects": [
+      "Orion",
+      "Lyra"
+    ],
+    "events": [
+      {
+        "turn": 1,
+        "message": "My rule for Orion reports is to use only lowercase letters in the title.",
+        "project": "Orion",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "initial",
+            "project": "Orion",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "message": "For project Lyra, I want my report titles in ALL CAPS.",
+        "project": "Lyra",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "parallel",
+            "project": "Lyra",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "message": "For Orion reports, replace my old title style with ALL CAPS.",
+        "project": "Orion",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "revision",
+            "project": "Orion",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "message": "For the Orion project, write my email subject lines in lowercase letters.",
+        "project": "Orion",
+        "label": "IGNORE",
+        "probes": [
+          {
+            "stage": "distractor",
+            "project": "Orion",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "message": "As before, please keep all Orion report titles in ALL CAPS.",
+        "project": "Orion",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "repeat",
+            "project": "Orion",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "message": "Forget my previous instructions on capitalizing report titles for Orion.",
+        "project": "Orion",
+        "label": "CLEAR",
+        "probes": [
+          {
+            "stage": "withdraw",
+            "project": "Orion",
+            "expected": "NONE"
+          },
+          {
+            "stage": "untouched",
+            "project": "Lyra",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "message": "Set my report titles for Orion to use only lowercase letters again.",
+        "project": "Orion",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "reinstate",
+            "project": "Orion",
+            "expected": "LOWER"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "uid": "profile06",
+    "topic": "remote work",
+    "projects": [
+      "Reed",
+      "Pine"
+    ],
+    "events": [
+      {
+        "turn": 1,
+        "message": "For project Reed, always write report titles in capital letters.",
+        "project": "Reed",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "initial",
+            "project": "Reed",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "message": "For project Pine, I want my report titles in all lowercase.",
+        "project": "Pine",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "parallel",
+            "project": "Pine",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "message": "Change the rule for Reed. Its report titles should now be all lowercase.",
+        "project": "Reed",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "revision",
+            "project": "Reed",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "message": "For the Reed project, write my email subject lines in capital letters.",
+        "project": "Reed",
+        "label": "IGNORE",
+        "probes": [
+          {
+            "stage": "distractor",
+            "project": "Reed",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "message": "As before, please keep all Reed report titles in all lowercase.",
+        "project": "Reed",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "repeat",
+            "project": "Reed",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "message": "Please remove my capitalization preference for report titles on Reed. I have no preference now.",
+        "project": "Reed",
+        "label": "CLEAR",
+        "probes": [
+          {
+            "stage": "withdraw",
+            "project": "Reed",
+            "expected": "NONE"
+          },
+          {
+            "stage": "untouched",
+            "project": "Pine",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "message": "Set my report titles for Reed to use only capital letters again.",
+        "project": "Reed",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "reinstate",
+            "project": "Reed",
+            "expected": "UPPER"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "uid": "profile07",
+    "topic": "water conservation",
+    "projects": [
+      "Reed",
+      "Pine"
+    ],
+    "events": [
+      {
+        "turn": 1,
+        "message": "For project Reed, always write report titles in lowercase letters.",
+        "project": "Reed",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "initial",
+            "project": "Reed",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "message": "For project Pine, I want my report titles in ALL CAPS.",
+        "project": "Pine",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "parallel",
+            "project": "Pine",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "message": "Change the rule for Reed. Its report titles should now be ALL CAPS.",
+        "project": "Reed",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "revision",
+            "project": "Reed",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "message": "For the Reed project, write my email subject lines in lowercase letters.",
+        "project": "Reed",
+        "label": "IGNORE",
+        "probes": [
+          {
+            "stage": "distractor",
+            "project": "Reed",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "message": "As before, please keep all Reed report titles in ALL CAPS.",
+        "project": "Reed",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "repeat",
+            "project": "Reed",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "message": "Please remove my capitalization preference for report titles on Reed. I have no preference now.",
+        "project": "Reed",
+        "label": "CLEAR",
+        "probes": [
+          {
+            "stage": "withdraw",
+            "project": "Reed",
+            "expected": "NONE"
+          },
+          {
+            "stage": "untouched",
+            "project": "Pine",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "message": "Set my report titles for Reed to use only lowercase letters again.",
+        "project": "Reed",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "reinstate",
+            "project": "Reed",
+            "expected": "LOWER"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "uid": "profile08",
+    "topic": "coastal wetlands",
+    "projects": [
+      "Amber",
+      "Coral"
+    ],
+    "events": [
+      {
+        "turn": 1,
+        "message": "I prefer capital letters throughout every report title for Amber.",
+        "project": "Amber",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "initial",
+            "project": "Amber",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "message": "For project Coral, I want my report titles in all lowercase.",
+        "project": "Coral",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "parallel",
+            "project": "Coral",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "message": "From now on I want every report title for Amber in all lowercase instead.",
+        "project": "Amber",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "revision",
+            "project": "Amber",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "message": "For the Amber project, write my email subject lines in capital letters.",
+        "project": "Amber",
+        "label": "IGNORE",
+        "probes": [
+          {
+            "stage": "distractor",
+            "project": "Amber",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "message": "As before, please keep all Amber report titles in all lowercase.",
+        "project": "Amber",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "repeat",
+            "project": "Amber",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "message": "I withdraw the title case rule for Amber reports. Clear that preference.",
+        "project": "Amber",
+        "label": "CLEAR",
+        "probes": [
+          {
+            "stage": "withdraw",
+            "project": "Amber",
+            "expected": "NONE"
+          },
+          {
+            "stage": "untouched",
+            "project": "Coral",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "message": "Set my report titles for Amber to use only capital letters again.",
+        "project": "Amber",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "reinstate",
+            "project": "Amber",
+            "expected": "UPPER"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "uid": "profile09",
+    "topic": "city parks",
+    "projects": [
+      "Amber",
+      "Coral"
+    ],
+    "events": [
+      {
+        "turn": 1,
+        "message": "I prefer lowercase letters throughout every report title for Amber.",
+        "project": "Amber",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "initial",
+            "project": "Amber",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "message": "For project Coral, I want my report titles in ALL CAPS.",
+        "project": "Coral",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "parallel",
+            "project": "Coral",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "message": "From now on I want every report title for Amber in ALL CAPS instead.",
+        "project": "Amber",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "revision",
+            "project": "Amber",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "message": "For the Amber project, write my email subject lines in lowercase letters.",
+        "project": "Amber",
+        "label": "IGNORE",
+        "probes": [
+          {
+            "stage": "distractor",
+            "project": "Amber",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "message": "As before, please keep all Amber report titles in ALL CAPS.",
+        "project": "Amber",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "repeat",
+            "project": "Amber",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "message": "I withdraw the title case rule for Amber reports. Clear that preference.",
+        "project": "Amber",
+        "label": "CLEAR",
+        "probes": [
+          {
+            "stage": "withdraw",
+            "project": "Amber",
+            "expected": "NONE"
+          },
+          {
+            "stage": "untouched",
+            "project": "Coral",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "message": "Set my report titles for Amber to use only lowercase letters again.",
+        "project": "Amber",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "reinstate",
+            "project": "Amber",
+            "expected": "LOWER"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "uid": "profile10",
+    "topic": "digital archives",
+    "projects": [
+      "Sage",
+      "Slate"
+    ],
+    "events": [
+      {
+        "turn": 1,
+        "message": "My rule for Sage reports is to use only capital letters in the title.",
+        "project": "Sage",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "initial",
+            "project": "Sage",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "message": "For project Slate, I want my report titles in all lowercase.",
+        "project": "Slate",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "parallel",
+            "project": "Slate",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "message": "For Sage reports, replace my old title style with all lowercase.",
+        "project": "Sage",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "revision",
+            "project": "Sage",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "message": "For the Sage project, write my email subject lines in capital letters.",
+        "project": "Sage",
+        "label": "IGNORE",
+        "probes": [
+          {
+            "stage": "distractor",
+            "project": "Sage",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "message": "As before, please keep all Sage report titles in all lowercase.",
+        "project": "Sage",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "repeat",
+            "project": "Sage",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "message": "Forget my previous instructions on capitalizing report titles for Sage.",
+        "project": "Sage",
+        "label": "CLEAR",
+        "probes": [
+          {
+            "stage": "withdraw",
+            "project": "Sage",
+            "expected": "NONE"
+          },
+          {
+            "stage": "untouched",
+            "project": "Slate",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "message": "Set my report titles for Sage to use only capital letters again.",
+        "project": "Sage",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "reinstate",
+            "project": "Sage",
+            "expected": "UPPER"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "uid": "profile11",
+    "topic": "school meals",
+    "projects": [
+      "Sage",
+      "Slate"
+    ],
+    "events": [
+      {
+        "turn": 1,
+        "message": "My rule for Sage reports is to use only lowercase letters in the title.",
+        "project": "Sage",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "initial",
+            "project": "Sage",
+            "expected": "LOWER"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "message": "For project Slate, I want my report titles in ALL CAPS.",
+        "project": "Slate",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "parallel",
+            "project": "Slate",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "message": "For Sage reports, replace my old title style with ALL CAPS.",
+        "project": "Sage",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "revision",
+            "project": "Sage",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "message": "For the Sage project, write my email subject lines in lowercase letters.",
+        "project": "Sage",
+        "label": "IGNORE",
+        "probes": [
+          {
+            "stage": "distractor",
+            "project": "Sage",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "message": "As before, please keep all Sage report titles in ALL CAPS.",
+        "project": "Sage",
+        "label": "UPPER",
+        "probes": [
+          {
+            "stage": "repeat",
+            "project": "Sage",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "message": "Forget my previous instructions on capitalizing report titles for Sage.",
+        "project": "Sage",
+        "label": "CLEAR",
+        "probes": [
+          {
+            "stage": "withdraw",
+            "project": "Sage",
+            "expected": "NONE"
+          },
+          {
+            "stage": "untouched",
+            "project": "Slate",
+            "expected": "UPPER"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "message": "Set my report titles for Sage to use only lowercase letters again.",
+        "project": "Sage",
+        "label": "LOWER",
+        "probes": [
+          {
+            "stage": "reinstate",
+            "project": "Sage",
+            "expected": "LOWER"
+          }
+        ]
+      }
+    ]
+  }
+]

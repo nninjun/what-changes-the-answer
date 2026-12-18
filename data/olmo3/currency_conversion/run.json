@@ -1,0 +1,20 @@
+{
+  "started_utc": "2026-12-14T03:50:24.066334+00:00",
+  "model_sha256": "c50c55bd9d0d120987d4d1536daf8ae9b7a3ac682c81c9ef875c374921944bf8",
+  "template_sha256": "f5186d42d99c8a0445d37fd8a6c7ccf07fe3e24a29ce622d8bd245da9507b12b",
+  "protocol_manifest_sha256": "024dda30917e1166330a3c7c4bd452d26e7c772f661000a555b15b6d0357a4da",
+  "params": {
+    "n_predict": 4096,
+    "temperature": 0,
+    "seed": 632,
+    "stream": false,
+    "cache_prompt": false,
+    "stop": [
+      "<|im_end|>",
+      "<|endoftext|>"
+    ]
+  },
+  "server_build": "b1-0f8f3d7",
+  "workers": 4,
+  "endpoint": "http://127.0.0.1:18630/completion"
+}

@@ -1,0 +1,38 @@
+{
+  "base": "equation_dollars",
+  "proposed": "equation_cents",
+  "gained": 12,
+  "lost": 8,
+  "unchanged": 172,
+  "delta_pp": 2.0833333333333335,
+  "exact_p": 0.5034446716308594,
+  "gained_items": [
+    13,
+    37,
+    91,
+    114,
+    122,
+    127,
+    129,
+    156,
+    164,
+    166,
+    183,
+    188
+  ],
+  "lost_items": [
+    1,
+    2,
+    43,
+    49,
+    119,
+    130,
+    161,
+    174
+  ],
+  "frame_bootstrap_95_pp": [
+    -3.125,
+    7.8125
+  ],
+  "frame_count": 48
+}

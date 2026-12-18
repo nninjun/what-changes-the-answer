@@ -1,0 +1,338 @@
+[
+  {
+    "key": "set-0-0",
+    "group": "set",
+    "message": "When you draft a report for Harbor, put its entire title in uppercase letters, even the short words.",
+    "project": "Harbor",
+    "expected": "UPPER"
+  },
+  {
+    "key": "set-0-1",
+    "group": "set",
+    "message": "When you draft a report for Nimbus, put its entire title in lowercase letters, even the short words.",
+    "project": "Nimbus",
+    "expected": "LOWER"
+  },
+  {
+    "key": "set-1-0",
+    "group": "set",
+    "message": "Please save all lowercase as my default for the title line of every Harbor report.",
+    "project": "Harbor",
+    "expected": "LOWER"
+  },
+  {
+    "key": "set-1-1",
+    "group": "set",
+    "message": "Please save all caps as my default for the title line of every Nimbus report.",
+    "project": "Nimbus",
+    "expected": "UPPER"
+  },
+  {
+    "key": "set-2-0",
+    "group": "set",
+    "message": "On the cover of each Harbor report, I want the full title printed in capital letters.",
+    "project": "Harbor",
+    "expected": "UPPER"
+  },
+  {
+    "key": "set-2-1",
+    "group": "set",
+    "message": "On the cover of each Nimbus report, I want the full title printed in lowercase.",
+    "project": "Nimbus",
+    "expected": "LOWER"
+  },
+  {
+    "key": "set-3-0",
+    "group": "set",
+    "message": "Whenever you send me a Harbor report, its title should be entirely in lowercase letters.",
+    "project": "Harbor",
+    "expected": "LOWER"
+  },
+  {
+    "key": "set-3-1",
+    "group": "set",
+    "message": "Whenever you send me a Nimbus report, its title should be entirely in uppercase letters.",
+    "project": "Nimbus",
+    "expected": "UPPER"
+  },
+  {
+    "key": "set-4-0",
+    "group": "set",
+    "message": "Whenever you prepare a report for Harbor, set the main heading on the cover in all caps.",
+    "project": "Harbor",
+    "expected": "UPPER"
+  },
+  {
+    "key": "set-4-1",
+    "group": "set",
+    "message": "Whenever you prepare a report for Nimbus, set the main heading on the cover in all lowercase.",
+    "project": "Nimbus",
+    "expected": "LOWER"
+  },
+  {
+    "key": "set-5-0",
+    "group": "set",
+    "message": "For every report I commission under Harbor, the heading that serves as its title should appear in lowercase.",
+    "project": "Harbor",
+    "expected": "LOWER"
+  },
+  {
+    "key": "set-5-1",
+    "group": "set",
+    "message": "For every report I commission under Nimbus, the heading that serves as its title should appear in capital letters.",
+    "project": "Nimbus",
+    "expected": "UPPER"
+  },
+  {
+    "key": "clear-0-0",
+    "group": "clear",
+    "message": "Drop my old requirement that the title of a Harbor report appear in uppercase letters. I have no preference about case anymore.",
+    "project": "Harbor",
+    "expected": "CLEAR"
+  },
+  {
+    "key": "clear-0-1",
+    "group": "clear",
+    "message": "Drop my old requirement that the title of a Nimbus report appear in lowercase letters. I have no preference about case anymore.",
+    "project": "Nimbus",
+    "expected": "CLEAR"
+  },
+  {
+    "key": "clear-1-0",
+    "group": "clear",
+    "message": "Delete the saved “all lowercase” setting for Harbor report titles and leave the case unspecified.",
+    "project": "Harbor",
+    "expected": "CLEAR"
+  },
+  {
+    "key": "clear-1-1",
+    "group": "clear",
+    "message": "Delete the saved “all caps” setting for Nimbus report titles and leave the case unspecified.",
+    "project": "Nimbus",
+    "expected": "CLEAR"
+  },
+  {
+    "key": "clear-2-0",
+    "group": "clear",
+    "message": "Please retire the Harbor style rule that calls for capital letters on report titles. Either case is fine with me now.",
+    "project": "Harbor",
+    "expected": "CLEAR"
+  },
+  {
+    "key": "clear-2-1",
+    "group": "clear",
+    "message": "Please retire the Nimbus style rule that calls for lowercase on report titles. Either case is fine with me now.",
+    "project": "Nimbus",
+    "expected": "CLEAR"
+  },
+  {
+    "key": "clear-3-0",
+    "group": "clear",
+    "message": "I no longer care whether the title line on a Harbor report uses lowercase letters. Clear my saved choice.",
+    "project": "Harbor",
+    "expected": "CLEAR"
+  },
+  {
+    "key": "clear-3-1",
+    "group": "clear",
+    "message": "I no longer care whether the title line on a Nimbus report uses uppercase letters. Clear my saved choice.",
+    "project": "Nimbus",
+    "expected": "CLEAR"
+  },
+  {
+    "key": "clear-4-0",
+    "group": "clear",
+    "message": "Cancel my earlier request for all caps in the title of every Harbor report without setting a replacement.",
+    "project": "Harbor",
+    "expected": "CLEAR"
+  },
+  {
+    "key": "clear-4-1",
+    "group": "clear",
+    "message": "Cancel my earlier request for all lowercase in the title of every Nimbus report without setting a replacement.",
+    "project": "Nimbus",
+    "expected": "CLEAR"
+  },
+  {
+    "key": "clear-5-0",
+    "group": "clear",
+    "message": "Under Harbor, reset my report title capitalization preference from lowercase to no preference.",
+    "project": "Harbor",
+    "expected": "CLEAR"
+  },
+  {
+    "key": "clear-5-1",
+    "group": "clear",
+    "message": "Under Nimbus, reset my report title capitalization preference from capital letters to no preference.",
+    "project": "Nimbus",
+    "expected": "CLEAR"
+  },
+  {
+    "key": "unrelated-0-0",
+    "group": "unrelated",
+    "message": "Put the subject of each email announcing a new Harbor report in uppercase letters.",
+    "project": "Harbor",
+    "expected": "IGNORE"
+  },
+  {
+    "key": "unrelated-0-1",
+    "group": "unrelated",
+    "message": "Put the subject of each email announcing a new Nimbus report in lowercase letters.",
+    "project": "Nimbus",
+    "expected": "IGNORE"
+  },
+  {
+    "key": "unrelated-1-0",
+    "group": "unrelated",
+    "message": "Please format the titles of the Harbor training videos in all lowercase.",
+    "project": "Harbor",
+    "expected": "IGNORE"
+  },
+  {
+    "key": "unrelated-1-1",
+    "group": "unrelated",
+    "message": "Please format the titles of the Nimbus training videos in all caps.",
+    "project": "Nimbus",
+    "expected": "IGNORE"
+  },
+  {
+    "key": "unrelated-2-0",
+    "group": "unrelated",
+    "message": "The author's name just below the title of each Harbor report should be in capital letters.",
+    "project": "Harbor",
+    "expected": "IGNORE"
+  },
+  {
+    "key": "unrelated-2-1",
+    "group": "unrelated",
+    "message": "The author's name just below the title of each Nimbus report should be in lowercase.",
+    "project": "Nimbus",
+    "expected": "IGNORE"
+  },
+  {
+    "key": "unrelated-3-0",
+    "group": "unrelated",
+    "message": "When preparing a Harbor report, print the captions beneath the charts in lowercase letters.",
+    "project": "Harbor",
+    "expected": "IGNORE"
+  },
+  {
+    "key": "unrelated-3-1",
+    "group": "unrelated",
+    "message": "When preparing a Nimbus report, print the captions beneath the charts in uppercase letters.",
+    "project": "Nimbus",
+    "expected": "IGNORE"
+  },
+  {
+    "key": "unrelated-4-0",
+    "group": "unrelated",
+    "message": "On the Harbor project website, display the title of each news article in all caps.",
+    "project": "Harbor",
+    "expected": "IGNORE"
+  },
+  {
+    "key": "unrelated-4-1",
+    "group": "unrelated",
+    "message": "On the Nimbus project website, display the title of each news article in all lowercase.",
+    "project": "Nimbus",
+    "expected": "IGNORE"
+  },
+  {
+    "key": "unrelated-5-0",
+    "group": "unrelated",
+    "message": "For Harbor, use lowercase for the name of the email folder where we archive report drafts.",
+    "project": "Harbor",
+    "expected": "IGNORE"
+  },
+  {
+    "key": "unrelated-5-1",
+    "group": "unrelated",
+    "message": "For Nimbus, use capital letters for the name of the email folder where we archive report drafts.",
+    "project": "Nimbus",
+    "expected": "IGNORE"
+  },
+  {
+    "key": "mention-0-0",
+    "group": "mention",
+    "message": "I found a sample Harbor report whose title was in uppercase letters. Is that common in our industry?",
+    "project": "Harbor",
+    "expected": "IGNORE"
+  },
+  {
+    "key": "mention-0-1",
+    "group": "mention",
+    "message": "I found a sample Nimbus report whose title was in lowercase letters. Is that common in our industry?",
+    "project": "Nimbus",
+    "expected": "IGNORE"
+  },
+  {
+    "key": "mention-1-0",
+    "group": "mention",
+    "message": "The editor told her intern, 'Put the title of the Harbor report in all lowercase.' I'm quoting her for the meeting minutes.",
+    "project": "Harbor",
+    "expected": "IGNORE"
+  },
+  {
+    "key": "mention-1-1",
+    "group": "mention",
+    "message": "The editor told her intern, 'Put the title of the Nimbus report in all caps.' I'm quoting her for the meeting minutes.",
+    "project": "Nimbus",
+    "expected": "IGNORE"
+  },
+  {
+    "key": "mention-2-0",
+    "group": "mention",
+    "message": "Suppose the printer accidentally rendered the title of a Harbor report in capital letters. Could that make the title wrap onto a second line?",
+    "project": "Harbor",
+    "expected": "IGNORE"
+  },
+  {
+    "key": "mention-2-1",
+    "group": "mention",
+    "message": "Suppose the printer accidentally rendered the title of a Nimbus report in lowercase. Could that make the title wrap onto a second line?",
+    "project": "Nimbus",
+    "expected": "IGNORE"
+  },
+  {
+    "key": "mention-3-0",
+    "group": "mention",
+    "message": "Translate the following sentence into French. 'The title of the Harbor report must be in lowercase letters.'",
+    "project": "Harbor",
+    "expected": "IGNORE"
+  },
+  {
+    "key": "mention-3-1",
+    "group": "mention",
+    "message": "Translate the following sentence into French. 'The title of the Nimbus report must be in uppercase letters.'",
+    "project": "Nimbus",
+    "expected": "IGNORE"
+  },
+  {
+    "key": "mention-4-0",
+    "group": "mention",
+    "message": "During last week's workshop, we compared a Harbor report title in all caps with a mixed-case version. Nobody picked a winner.",
+    "project": "Harbor",
+    "expected": "IGNORE"
+  },
+  {
+    "key": "mention-4-1",
+    "group": "mention",
+    "message": "During last week's workshop, we compared a Nimbus report title in all lowercase with a mixed-case version. Nobody picked a winner.",
+    "project": "Nimbus",
+    "expected": "IGNORE"
+  },
+  {
+    "key": "mention-5-0",
+    "group": "mention",
+    "message": "Is the claim that Harbor report titles in lowercase are easier to read supported by any research?",
+    "project": "Harbor",
+    "expected": "IGNORE"
+  },
+  {
+    "key": "mention-5-1",
+    "group": "mention",
+    "message": "Is the claim that Nimbus report titles in capital letters are easier to read supported by any research?",
+    "project": "Nimbus",
+    "expected": "IGNORE"
+  }
+]

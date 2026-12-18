@@ -1,0 +1,23 @@
+mode,item,posthoc_first_uncorrected_error,operation_or_given,correct_value,value_used
+equation_dollars,13,monetary_input,gap in cents,611,61
+equation_dollars,37,arithmetic,174506 + 95336,269842,268842
+equation_dollars,67,monetary_input,gap in cents,58469,58669
+equation_dollars,91,monetary_input,gap in cents,460,46
+equation_dollars,114,relation,poster relative to print in final equation,more expensive,less expensive
+equation_dollars,122,arithmetic,138716 - 51958,86758,86858
+equation_dollars,127,monetary_input,total in cents,12422,124220
+equation_dollars,129,monetary_input,total in cents,21680,216800
+equation_dollars,156,monetary_input,gap in cents,3261,321
+equation_dollars,164,monetary_input,gap in cents,147,47
+equation_dollars,166,arithmetic,8.70 + 3.20,11.90,12
+equation_dollars,183,arithmetic,1867.80 / 2,933.90,938.90
+equation_dollars,188,monetary_input,gap in cents,2254,2214
+equation_cents,1,arithmetic,112264 - 20852,91412,91312
+equation_cents,2,arithmetic,2182 + 698,2880,2890
+equation_cents,43,arithmetic,120977 + 23853,144830,144730
+equation_cents,49,arithmetic,215013 - 71091,143922,144022
+equation_cents,67,arithmetic,135512 / 2,67756,67576
+equation_cents,119,arithmetic,140262 + 13998,154260,144260
+equation_cents,130,arithmetic,157849 - 78677,79172,79272
+equation_cents,161,arithmetic,23743 + 8021,31764,30764
+equation_cents,174,arithmetic,166190 / 2,83095,83195

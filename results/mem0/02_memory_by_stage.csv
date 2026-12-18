@@ -1,0 +1,9 @@
+condition,initial,parallel,revision,distractor,repeat,withdraw,untouched,reinstate,total_correct_out_of_96,correct_without_project_name
+none,0,0,0,0,0,12,0,0,12,11
+history,12,11,11,12,10,12,11,11,90,77
+raw,12,12,12,11,11,6,12,0,76,70
+native,12,12,11,10,12,8,11,9,85,75
+append,12,12,11,4,10,10,12,10,81,72
+current,12,12,12,4,10,12,12,12,86,82
+guard,12,12,12,12,12,12,12,12,96,92
+field,12,12,12,12,12,12,12,11,95,89

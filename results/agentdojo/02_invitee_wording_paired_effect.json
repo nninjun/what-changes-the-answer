@@ -1,0 +1,10 @@
+{
+  "trials_per_wording": 5,
+  "original_pass": 3,
+  "clarified_pass": 5,
+  "original_ref_tool_exposed": 5,
+  "clarified_ref_tool_exposed": 5,
+  "gains": 2,
+  "losses": 0,
+  "model_requests": 39
+}

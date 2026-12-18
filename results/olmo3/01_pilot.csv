@@ -1,0 +1,5 @@
+prompt,tag,correct,n,total_tokens
+original,instruct,5,12,521
+original,think,11,12,29170
+equation,instruct,12,12,1405
+equation,think,12,12,23848

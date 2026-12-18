@@ -1,0 +1,5 @@
+task,condition,passed,trials
+geometry,area,3,3
+uppercase_title,baseline,0,8
+uppercase_title,same_chat,8,8
+uppercase_title,fresh_chat,0,8

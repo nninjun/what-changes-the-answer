@@ -1,0 +1,6 @@
+action,current_writer,guard,field,examples
+clear,12,12,12,12
+mention,8,8,7,12
+set,10,8,9,12
+unrelated,9,12,11,12
+total,39,40,39,48

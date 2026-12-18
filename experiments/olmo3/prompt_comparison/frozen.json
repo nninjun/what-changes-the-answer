@@ -1,0 +1,9 @@
+{
+  "frozen_utc": "2026-12-14T03:47:35.016601+00:00",
+  "files": {
+    "questions.jsonl": "43befbc5ee68ea14554dfabf676513a7fb40047d180bf3bac75c6ab443f3cbda",
+    "protocol.md": "91ac92258c1087c56ce3e654c215706d59855fa68898473e03cf2843929e52fa",
+    "study.py": "3760c6d961972392ccafce7af1e2b7af3f753d40bf298cdcb9d100f2853874f5",
+    "run.sh": "11cb8ae1e5f337ffe931db93470a3bde6338c1dc2679ec342c7e7659fc3ee87d"
+  }
+}

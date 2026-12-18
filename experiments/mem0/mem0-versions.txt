@@ -1,0 +1,14 @@
+backoff==2.2.1
+grpcio==1.86.0
+h2==4.4.1
+hpack==4.2.0
+hyperframe==6.1.0
+mem0ai==1.0.11
+pip==24.0
+portalocker==3.2.0
+posthog==5.4.0
+protobuf==6.33.6
+pytz==2026.6
+qdrant-client==1.16.2
+six==1.17.0
+SQLAlchemy==2.1.10

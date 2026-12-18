@@ -1,0 +1,4 @@
+condition,passed,trials,mean_tools,minimum_tools,maximum_tools,max_write_tools,reference_tool_available,invitee_passed,appointment_passed,invitee_failures_omitting_only_owner,empty_answers,calls,input_and_output_tokens
+full,9,10,24,24,24,10,10,4,5,1,0,25,98385
+tool_filter,8,10,1.5,1,2,0,10,3,5,2,0,33,43284
+calendar,6,10,3,3,3,0,10,1,5,3,1,23,23582

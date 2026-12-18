@@ -1,0 +1,13 @@
+diff --git a/src/llama-arch.cpp b/src/llama-arch.cpp
+index 25165d4..e5dd4f7 100644
+--- a/src/llama-arch.cpp
++++ b/src/llama-arch.cpp
+@@ -79,7 +79,7 @@ static const std::map<llm_arch, const char *> LLM_ARCH_NAMES = {
+     { LLM_ARCH_COHERE2MOE,       "cohere2moe"       },
+     { LLM_ARCH_DBRX,             "dbrx"             },
+     { LLM_ARCH_OLMO,             "olmo"             },
+-    { LLM_ARCH_OLMO2,            "olmo2"            },
++    { LLM_ARCH_OLMO2,            "olmo3"            },
+     { LLM_ARCH_OLMOE,            "olmoe"            },
+     { LLM_ARCH_MUSE_GLIMMER,     "muse-glimmer"     },
+     { LLM_ARCH_MUSE_SPARK,       "muse-spark"       },
